@@ -1,0 +1,42 @@
+# 复制本文件为同目录 settings.toml 并填写本机实际路径（settings.toml 已被 .gitignore 忽略）
+
+[vault]
+# Obsidian 知识库根目录（支持正斜杠或双反斜杠）
+root = "%USERPROFILE%/ObsidianVault"
+video_dir = "视频解析文件夹"
+article_dir = "图文收藏文件夹"
+text_dir = "文字摘录文件夹"
+
+[tools]
+# 外部 CLI 路径：请按本机实际安装位置填写（video-extractor 可从 https://github.com/2576172800yy-png/video-extractor 获取）
+vext_exe = "%USERPROFILE%/.venvs/video-extractor-v2/Scripts/vext.exe"
+vext_python = "%USERPROFILE%/.venvs/video-extractor-v2/Scripts/python.exe"
+cover_script = "%USERPROFILE%/.agents/skills/video-extractor/scripts/generate_cover_grid.py"
+# 可选：twitter-cli 无头加速路径；留空或不存在时自动降级 Ego 浏览器抓取
+twitter_exe = "%USERPROFILE%/.agent-reach-venv/Scripts/twitter.exe"
+ego_server_name = ""
+
+[network]
+# 留空表示实时跟随 Windows 系统代理（开系统代理走代理，关代理或开 TUN 自动直连）
+proxy = ""
+request_timeout_s = 20
+
+[llm]
+# 以下为默认值，可在 .env 或桌面配置面板中通过 LLM_BASE_URL / LLM_API_KEY / LLM_MODEL 等一键覆盖
+base_url = "https://api.deepseek.com"
+model = "deepseek-flash"
+thinking_mode = "deepseek"
+use_proxy = "system"
+video_thinking = true
+article_thinking = false
+text_thinking = false
+long_timeline_chars = 25000
+max_retries = 3
+
+[video]
+long_video_minutes = 45
+long_video_mb = 400
+pre_download_timeout_s = 1800
+
+[feishu]
+backfill_hours = 72

@@ -1,0 +1,17 @@
+[network]
+# 运行时会按实时系统代理动态覆盖，此处留空避免写死端口
+proxy = ""
+socket_timeout = 30
+retries = 3
+
+[visual]
+scene_threshold = 22.0
+target_fps = 1.0
+interval_seconds = 30.0
+max_frames = 72
+max_width = 960
+jpeg_quality = 85
+
+[fetcher]
+max_height = 480
+max_filesize_mb = 2048
